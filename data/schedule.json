@@ -1,21 +1,7 @@
 {
- "updatedAt": "2026-11-29T21:20:37+08:00",
+ "updatedAt": "2026-11-30T01:12:19+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "wta-2026-1023-ls003",
-   "src": "wta",
-   "sport": "tennis",
-   "sub": "广州 WTA250 · 女单半决赛",
-   "title": "孙欣然 vs 达特",
-   "teams": [
-    "孙欣然",
-    "达特"
-   ],
-   "date": "2026-10-31",
-   "dur": 150,
-   "result": "孙欣然 1:2 达特（7-5 6-7(1) 0-6）"
-  },
   {
    "id": "s16-sw-7",
    "sport": "lol",
@@ -2198,48 +2184,6 @@
    "note": "Anfield"
   },
   {
-   "id": "liga-2026-151",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第16轮",
-   "title": "马德里竞技 vs 瓦伦西亚",
-   "teams": [
-    "马德里竞技",
-    "瓦伦西亚"
-   ],
-   "date": "2026-12-13",
-   "dur": 115,
-   "note": "Riyadh Air Metropolitano · 开球时间待联赛公布"
-  },
-  {
-   "id": "liga-2026-157",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第16轮",
-   "title": "马拉加 vs 巴塞罗那",
-   "teams": [
-    "马拉加",
-    "巴塞罗那"
-   ],
-   "date": "2026-12-13",
-   "dur": 115,
-   "note": "La Rosaleda · 开球时间待联赛公布"
-  },
-  {
-   "id": "liga-2026-158",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第16轮",
-   "title": "皇家马德里 vs 奥萨苏纳",
-   "teams": [
-    "皇家马德里",
-    "奥萨苏纳"
-   ],
-   "date": "2026-12-13",
-   "dur": 115,
-   "note": "Bernabéu · 开球时间待联赛公布"
-  },
-  {
    "id": "epl-2026-149",
    "src": "epl",
    "sport": "football",
@@ -2252,6 +2196,34 @@
    "bj": "2026-12-13 01:30",
    "dur": 115,
    "note": "Etihad Stadium"
+  },
+  {
+   "id": "liga-2026-157",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第16轮",
+   "title": "马拉加 vs 巴塞罗那",
+   "teams": [
+    "马拉加",
+    "巴塞罗那"
+   ],
+   "bj": "2026-12-13 01:30",
+   "dur": 115,
+   "note": "La Rosaleda"
+  },
+  {
+   "id": "liga-2026-151",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第16轮",
+   "title": "马德里竞技 vs 瓦伦西亚",
+   "teams": [
+    "马德里竞技",
+    "瓦伦西亚"
+   ],
+   "bj": "2026-12-13 21:00",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano"
   },
   {
    "id": "epl-2026-141",
@@ -2308,6 +2280,20 @@
    "bj": "2026-12-14 03:00",
    "dur": 115,
    "note": "Selhurst Park"
+  },
+  {
+   "id": "liga-2026-158",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第16轮",
+   "title": "皇家马德里 vs 奥萨苏纳",
+   "teams": [
+    "皇家马德里",
+    "奥萨苏纳"
+   ],
+   "bj": "2026-12-14 04:00",
+   "dur": 115,
+   "note": "Bernabéu"
   },
   {
    "id": "epl-2026-146",
@@ -2557,7 +2543,7 @@
   "德甲：11 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
-  "官方页面整理：0 条改动"
+  "官方页面整理：2 条改动"
  ],
  "review": {
   "by": "claude",
