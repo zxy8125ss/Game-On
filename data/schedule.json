@@ -1,26 +1,7 @@
 {
- "updatedAt": "2026-11-29T05:47:23+08:00",
+ "updatedAt": "2026-11-29T11:48:15+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "lol-115660540726095069",
-   "src": "lol",
-   "sport": "lol",
-   "sub": "S16 全球总决赛 · Swiss",
-   "title": "BLG vs TES",
-   "teams": [
-    "BLG",
-    "TES"
-   ],
-   "bj": "2026-10-30 07:00",
-   "dur": 180,
-   "channels": [
-    "哔哩哔哩",
-    "虎牙",
-    "斗鱼"
-   ],
-   "result": "BLG 1 : TES 2"
-  },
   {
    "id": "wta-2026-1023-ls003",
    "src": "wta",
