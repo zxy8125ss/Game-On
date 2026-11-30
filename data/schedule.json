@@ -1,79 +1,7 @@
 {
- "updatedAt": "2026-11-30T23:22:21+08:00",
+ "updatedAt": "2026-12-01T05:41:27+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "s16-sw-8",
-   "sport": "lol",
-   "sub": "S16 全球总决赛 · 瑞士轮（得州艾伦）",
-   "title": "瑞士轮 第8比赛日",
-   "teams": [
-    "AL",
-    "BLG",
-    "TES",
-    "iG"
-   ],
-   "bj": "2026-11-01 01:00",
-   "dur": 360,
-   "tbdTeams": true,
-   "note": "LPL：AL、BLG、TES、iG。每轮对阵抽签后公布"
-  },
-  {
-   "id": "epl-2026-90",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第9轮",
-   "title": "热刺 vs 水晶宫",
-   "teams": [
-    "热刺",
-    "水晶宫"
-   ],
-   "bj": "2026-11-01 01:30",
-   "dur": 115,
-   "note": "Tottenham Hotspur Stadium",
-   "result": "热刺 2:0 水晶宫"
-  },
-  {
-   "id": "bl-2026-72",
-   "src": "bl",
-   "sport": "football",
-   "sub": "德甲第8轮",
-   "title": "拜仁 vs 多特蒙德",
-   "teams": [
-    "拜仁",
-    "多特蒙德"
-   ],
-   "bj": "2026-11-01 01:30",
-   "dur": 115,
-   "note": "Allianz Arena",
-   "result": "拜仁 2:2 多特蒙德"
-  },
-  {
-   "id": "liga-2026-105",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第11轮",
-   "title": "巴塞罗那 vs 阿拉维斯",
-   "teams": [
-    "巴塞罗那",
-    "阿拉维斯"
-   ],
-   "bj": "2026-11-01 04:00",
-   "dur": 115,
-   "note": "Spotify Camp Nou",
-   "result": "巴塞罗那 6:1 阿拉维斯"
-  },
-  {
-   "id": "f1-2026-19-q",
-   "src": "f1",
-   "sport": "f1",
-   "sub": "墨西哥城大奖赛（第19站）",
-   "title": "排位赛",
-   "teams": [],
-   "bj": "2026-11-01 05:00",
-   "dur": 60,
-   "note": "罗德里格斯兄弟赛道"
-  },
   {
    "id": "lol-115660540726095093",
    "src": "lol",
@@ -2489,18 +2417,74 @@
    "bj": "2026-12-30 04:15",
    "dur": 115,
    "note": "Hill Dickinson Stadium"
+  },
+  {
+   "id": "epl-2026-175",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "富勒姆 vs 阿森纳",
+   "teams": [
+    "富勒姆",
+    "阿森纳"
+   ],
+   "bj": "2026-12-31 03:30",
+   "dur": 115,
+   "note": "Craven Cottage"
+  },
+  {
+   "id": "epl-2026-178",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "曼联 vs 桑德兰",
+   "teams": [
+    "曼联",
+    "桑德兰"
+   ],
+   "bj": "2026-12-31 03:30",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "epl-2026-171",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "阿斯顿维拉 vs 利物浦",
+   "teams": [
+    "阿斯顿维拉",
+    "利物浦"
+   ],
+   "bj": "2026-12-31 04:15",
+   "dur": 115,
+   "note": "Villa Park"
+  },
+  {
+   "id": "epl-2026-177",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "伊普斯维奇 vs 切尔西",
+   "teams": [
+    "伊普斯维奇",
+    "切尔西"
+   ],
+   "bj": "2026-12-31 04:15",
+   "dur": 115,
+   "note": "Portman Road"
   }
  ],
  "sources": [
-  "F1 官方赛历：4 场",
+  "F1 官方赛历：3 场",
   "欧国联 A 级：0 场",
   "欧冠：9 场",
-  "英超：30 场",
-  "西甲：14 场",
+  "英超：34 场",
+  "西甲：12 场",
   "德甲：10 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
-  "官方页面整理：1 条改动"
+  "官方页面整理：2 条改动"
  ],
  "review": {
   "by": "claude",
