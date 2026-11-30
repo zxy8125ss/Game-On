@@ -1,67 +1,7 @@
 {
- "updatedAt": "2026-11-30T12:17:42+08:00",
+ "updatedAt": "2026-11-30T23:22:21+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "epl-2026-84",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第9轮",
-   "title": "切尔西 vs 曼联",
-   "teams": [
-    "切尔西",
-    "曼联"
-   ],
-   "bj": "2026-10-31 20:30",
-   "dur": 115,
-   "note": "Stamford Bridge",
-   "result": "切尔西 2:0 曼联"
-  },
-  {
-   "id": "liga-2026-107",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第11轮",
-   "title": "莱万特 vs 马德里竞技",
-   "teams": [
-    "莱万特",
-    "马德里竞技"
-   ],
-   "bj": "2026-10-31 21:00",
-   "dur": 115,
-   "note": "Estadio Ciutat de València",
-   "result": "莱万特 0:2 马德里竞技"
-  },
-  {
-   "id": "bl-2026-71",
-   "src": "bl",
-   "sport": "football",
-   "sub": "德甲第8轮",
-   "title": "勒沃库森 vs 斯图加特",
-   "teams": [
-    "勒沃库森",
-    "斯图加特"
-   ],
-   "bj": "2026-10-31 22:30",
-   "dur": 115,
-   "note": "BayArena",
-   "result": "勒沃库森 2:4 斯图加特"
-  },
-  {
-   "id": "epl-2026-88",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第9轮",
-   "title": "曼城 vs 布莱顿",
-   "teams": [
-    "曼城",
-    "布莱顿"
-   ],
-   "bj": "2026-10-31 23:00",
-   "dur": 115,
-   "note": "Etihad Stadium",
-   "result": "曼城 0:1 布莱顿"
-  },
   {
    "id": "s16-sw-8",
    "sport": "lol",
@@ -1652,7 +1592,8 @@
    ],
    "bj": "2026-11-29 20:00",
    "dur": 115,
-   "note": "Hill Dickinson Stadium"
+   "note": "Hill Dickinson Stadium",
+   "result": "埃弗顿 1:1 利物浦"
   },
   {
    "id": "epl-2026-120",
@@ -1666,7 +1607,8 @@
    ],
    "bj": "2026-11-29 22:05",
    "dur": 115,
-   "note": "Stadium of Light"
+   "note": "Stadium of Light",
+   "result": "桑德兰 0:2 热刺"
   },
   {
    "id": "liga-2026-133",
@@ -1680,7 +1622,8 @@
    ],
    "bj": "2026-11-29 23:15",
    "dur": 115,
-   "note": "Estadio ABANCA-RIAZOR"
+   "note": "Estadio ABANCA-RIAZOR",
+   "result": "拉科鲁尼亚 1:5 巴塞罗那"
   },
   {
    "id": "f1-2026-22-r",
@@ -1705,7 +1648,8 @@
    ],
    "bj": "2026-11-30 00:30",
    "dur": 115,
-   "note": "Emirates Stadium"
+   "note": "Emirates Stadium",
+   "result": "阿森纳 2:2 曼城"
   },
   {
    "id": "bl-2026-99",
@@ -1719,7 +1663,8 @@
    ],
    "bj": "2026-11-30 02:30",
    "dur": 115,
-   "note": "SIGNAL IDUNA PARK"
+   "note": "SIGNAL IDUNA PARK",
+   "result": "多特蒙德 1:2 勒沃库森"
   },
   {
    "id": "liga-2026-229",
@@ -2550,12 +2495,12 @@
   "F1 官方赛历：4 场",
   "欧国联 A 级：0 场",
   "欧冠：9 场",
-  "英超：31 场",
+  "英超：30 场",
   "西甲：14 场",
-  "德甲：11 场",
+  "德甲：10 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
-  "官方页面整理：0 条改动"
+  "官方页面整理：1 条改动"
  ],
  "review": {
   "by": "claude",
