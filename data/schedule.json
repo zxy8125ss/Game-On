@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T12:46:01+08:00",
+ "updatedAt": "2026-12-01T19:55:22+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
   {
@@ -2190,48 +2190,6 @@
    "note": "Etihad Stadium"
   },
   {
-   "id": "liga-2026-163",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第17轮",
-   "title": "塞尔塔 vs 马德里竞技",
-   "teams": [
-    "塞尔塔",
-    "马德里竞技"
-   ],
-   "date": "2026-12-20",
-   "dur": 115,
-   "note": "Estadio ABANCA Balaídos · 开球时间待联赛公布"
-  },
-  {
-   "id": "liga-2026-164",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第17轮",
-   "title": "拉科鲁尼亚 vs 皇家马德里",
-   "teams": [
-    "拉科鲁尼亚",
-    "皇家马德里"
-   ],
-   "date": "2026-12-20",
-   "dur": 115,
-   "note": "Estadio ABANCA-RIAZOR · 开球时间待联赛公布"
-  },
-  {
-   "id": "liga-2026-165",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第17轮",
-   "title": "巴塞罗那 vs 皇家社会",
-   "teams": [
-    "巴塞罗那",
-    "皇家社会"
-   ],
-   "date": "2026-12-20",
-   "dur": 115,
-   "note": "Spotify Camp Nou · 开球时间待联赛公布"
-  },
-  {
    "id": "epl-2026-157",
    "src": "epl",
    "sport": "football",
@@ -2260,6 +2218,34 @@
    "note": "Red Bull Arena"
   },
   {
+   "id": "liga-2026-165",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第17轮",
+   "title": "巴塞罗那 vs 皇家社会",
+   "teams": [
+    "巴塞罗那",
+    "皇家社会"
+   ],
+   "bj": "2026-12-20 04:00",
+   "dur": 115,
+   "note": "Spotify Camp Nou"
+  },
+  {
+   "id": "liga-2026-163",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第17轮",
+   "title": "塞尔塔 vs 马德里竞技",
+   "teams": [
+    "塞尔塔",
+    "马德里竞技"
+   ],
+   "bj": "2026-12-20 23:15",
+   "dur": 115,
+   "note": "Estadio ABANCA Balaídos"
+  },
+  {
    "id": "epl-2026-152",
    "src": "epl",
    "sport": "football",
@@ -2272,6 +2258,20 @@
    "bj": "2026-12-21 00:30",
    "dur": 115,
    "note": "Emirates Stadium"
+  },
+  {
+   "id": "liga-2026-164",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第17轮",
+   "title": "拉科鲁尼亚 vs 皇家马德里",
+   "teams": [
+    "拉科鲁尼亚",
+    "皇家马德里"
+   ],
+   "bj": "2026-12-21 04:00",
+   "dur": 115,
+   "note": "Estadio ABANCA-RIAZOR"
   },
   {
    "id": "epl-2026-155",
@@ -2465,7 +2465,7 @@
   "德甲：10 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
-  "官方页面整理：0 条改动"
+  "官方页面整理：1 条改动"
  ],
  "review": {
   "by": "claude",
