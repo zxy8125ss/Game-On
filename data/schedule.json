@@ -1,21 +1,7 @@
 {
- "updatedAt": "2026-12-03T18:43:13+08:00",
+ "updatedAt": "2026-12-04T00:40:16+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "wta-2026-1074-ld011",
-   "src": "wta",
-   "sport": "tennis",
-   "sub": "香港 WTA250 · 女双16强",
-   "title": "李亚芯 / 吴芳娴 vs 威廉姆斯 / 徐一璠",
-   "teams": [
-    "李亚芯 / 吴芳娴",
-    "威廉姆斯 / 徐一璠"
-   ],
-   "date": "2026-11-04",
-   "dur": 90,
-   "result": "李亚芯 / 吴芳娴 1:2 威廉姆斯 / 徐一璠（6-4 3-6 0-1(4)）"
-  },
   {
    "id": "ucl-2049607",
    "src": "ucl",
@@ -1490,7 +1476,8 @@
    ],
    "bj": "2026-12-03 02:00",
    "dur": 115,
-   "note": "Anoeta"
+   "note": "Anoeta",
+   "result": "皇家社会 0:4 皇家马德里"
   },
   {
    "id": "epl-2026-124",
@@ -1504,7 +1491,8 @@
    ],
    "bj": "2026-12-03 03:30",
    "dur": 115,
-   "note": "Stamford Bridge"
+   "note": "Stamford Bridge",
+   "result": "切尔西 2:1 水晶宫"
   },
   {
    "id": "epl-2026-127",
@@ -1518,7 +1506,8 @@
    ],
    "bj": "2026-12-03 03:30",
    "dur": 115,
-   "note": "Anfield"
+   "note": "Anfield",
+   "result": "利物浦 2:1 桑德兰"
   },
   {
    "id": "epl-2026-128",
@@ -1532,7 +1521,8 @@
    ],
    "bj": "2026-12-03 03:30",
    "dur": 115,
-   "note": "Etihad Stadium"
+   "note": "Etihad Stadium",
+   "result": "曼城 2:0 利兹联"
   },
   {
    "id": "epl-2026-123",
@@ -1546,7 +1536,8 @@
    ],
    "bj": "2026-12-03 04:15",
    "dur": 115,
-   "note": "Gtech Community Stadium"
+   "note": "Gtech Community Stadium",
+   "result": "布伦特福德 1:1 阿森纳"
   },
   {
    "id": "epl-2026-129",
@@ -1560,7 +1551,8 @@
    ],
    "bj": "2026-12-03 04:15",
    "dur": 115,
-   "note": "St. James' Park"
+   "note": "St. James' Park",
+   "result": "纽卡斯尔 2:1 曼联"
   },
   {
    "id": "liga-2026-227",
@@ -1574,7 +1566,8 @@
    ],
    "bj": "2026-12-03 04:30",
    "dur": 115,
-   "note": "Spotify Camp Nou"
+   "note": "Spotify Camp Nou",
+   "result": "巴塞罗那 2:1 马德里竞技"
   },
   {
    "id": "epl-2026-130",
@@ -2357,14 +2350,98 @@
    "bj": "2026-12-31 04:15",
    "dur": 115,
    "note": "Portman Road"
+  },
+  {
+   "id": "epl-2026-184",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "布莱顿 vs 曼联",
+   "teams": [
+    "布莱顿",
+    "曼联"
+   ],
+   "bj": "2027-01-02 20:30",
+   "dur": 115,
+   "note": "American Express Stadium"
+  },
+  {
+   "id": "epl-2026-182",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "阿森纳 vs 伊普斯维奇",
+   "teams": [
+    "阿森纳",
+    "伊普斯维奇"
+   ],
+   "bj": "2027-01-02 23:00",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "epl-2026-187",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "利物浦 vs 考文垂",
+   "teams": [
+    "利物浦",
+    "考文垂"
+   ],
+   "bj": "2027-01-02 23:00",
+   "dur": 115,
+   "note": "Anfield"
+  },
+  {
+   "id": "liga-2026-173",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第18轮",
+   "title": "西班牙人 vs 巴塞罗那",
+   "teams": [
+    "西班牙人",
+    "巴塞罗那"
+   ],
+   "date": "2027-01-03",
+   "dur": 115,
+   "note": "RCDE Stadium · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-177",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第18轮",
+   "title": "巴列卡诺 vs 马德里竞技",
+   "teams": [
+    "巴列卡诺",
+    "马德里竞技"
+   ],
+   "date": "2027-01-03",
+   "dur": 115,
+   "note": "Estadio de Vallecas · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-178",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第18轮",
+   "title": "皇家马德里 vs 赫塔费",
+   "teams": [
+    "皇家马德里",
+    "赫塔费"
+   ],
+   "date": "2027-01-03",
+   "dur": 115,
+   "note": "Bernabéu · 开球时间待联赛公布"
   }
  ],
  "sources": [
   "F1 官方赛历：2 场",
   "欧国联 A 级：0 场",
   "欧冠：9 场",
-  "英超：31 场",
-  "西甲：11 场",
+  "英超：34 场",
+  "西甲：14 场",
   "德甲：9 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
