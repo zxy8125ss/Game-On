@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T01:28:37+08:00",
+ "updatedAt": "2026-12-07T05:56:30+08:00",
  "note": "自动更新 8/9 项成功",
  "matches": [
   {
@@ -2112,15 +2112,43 @@
    "bj": "2027-01-04 00:30",
    "dur": 115,
    "note": "Etihad Stadium"
+  },
+  {
+   "id": "epl-2026-191",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "阿森纳 vs 布伦特福德",
+   "teams": [
+    "阿森纳",
+    "布伦特福德"
+   ],
+   "bj": "2027-01-06 03:30",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "epl-2026-200",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "桑德兰 vs 利物浦",
+   "teams": [
+    "桑德兰",
+    "利物浦"
+   ],
+   "bj": "2027-01-06 04:15",
+   "dur": 115,
+   "note": "Stadium of Light"
   }
  ],
  "sources": [
   "F1 官方赛历：失败（403 https://api.jolpi.ca/ergast/f1/current/races.json?limit=100），保留旧数据",
   "欧国联 A 级：0 场",
   "欧冠：9 场",
-  "英超：30 场",
+  "英超：32 场",
   "西甲：12 场",
-  "德甲：9 场",
+  "德甲：8 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
   "官方页面整理：0 条改动"
