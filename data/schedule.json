@@ -1,42 +1,7 @@
 {
- "updatedAt": "2026-12-06T05:56:02+08:00",
- "note": "自动更新 9/9 项成功",
+ "updatedAt": "2026-12-06T12:01:44+08:00",
+ "note": "自动更新 8/9 项成功",
  "matches": [
-  {
-   "id": "s16-qf-3",
-   "sport": "lol",
-   "sub": "S16 全球总决赛 · 八强赛（得州艾伦）",
-   "title": "八强赛 第3场",
-   "teams": [
-    "AL",
-    "BLG",
-    "TES",
-    "iG"
-   ],
-   "bj": "2026-11-06 06:00",
-   "dur": 300,
-   "tbdTeams": true,
-   "note": "对阵待瑞士轮结束后确定"
-  },
-  {
-   "id": "lol-115660540726095097",
-   "src": "lol",
-   "sport": "lol",
-   "sub": "S16 全球总决赛 · Quarterfinals",
-   "title": "BLG vs DK",
-   "teams": [
-    "BLG",
-    "DK"
-   ],
-   "bj": "2026-11-06 06:00",
-   "dur": 300,
-   "channels": [
-    "哔哩哔哩",
-    "虎牙",
-    "斗鱼"
-   ],
-   "result": "BLG 3 : DK 0"
-  },
   {
    "id": "wta-2026-1074-ld003",
    "src": "wta",
@@ -1303,7 +1268,8 @@
    ],
    "bj": "2026-12-05 20:30",
    "dur": 115,
-   "note": "Stamford Bridge"
+   "note": "Stamford Bridge",
+   "result": "切尔西 3:0 利物浦"
   },
   {
    "id": "f1-2026-23-q",
@@ -1328,7 +1294,8 @@
    ],
    "bj": "2026-12-05 22:30",
    "dur": 115,
-   "note": "BayArena"
+   "note": "BayArena",
+   "result": "勒沃库森 3:1 门兴"
   },
   {
    "id": "epl-2026-137",
@@ -1342,7 +1309,8 @@
    ],
    "bj": "2026-12-05 23:00",
    "dur": 115,
-   "note": "Old Trafford"
+   "note": "Old Trafford",
+   "result": "曼联 3:1 考文垂"
   },
   {
    "id": "epl-2026-133",
@@ -1356,7 +1324,8 @@
    ],
    "bj": "2026-12-06 04:00",
    "dur": 115,
-   "note": "Gtech Community Stadium"
+   "note": "Gtech Community Stadium",
+   "result": "布伦特福德 1:1 曼城"
   },
   {
    "id": "liga-2026-144",
@@ -1370,7 +1339,8 @@
    ],
    "bj": "2026-12-06 04:00",
    "dur": 115,
-   "note": "Spotify Camp Nou"
+   "note": "Spotify Camp Nou",
+   "result": "巴塞罗那 4:1 塞尔塔"
   },
   {
    "id": "f1-2026-23-r",
@@ -2159,7 +2129,7 @@
   }
  ],
  "sources": [
-  "F1 官方赛历：2 场",
+  "F1 官方赛历：失败（403 https://api.jolpi.ca/ergast/f1/current/races.json?limit=100），保留旧数据",
   "欧国联 A 级：0 场",
   "欧冠：9 场",
   "英超：30 场",
