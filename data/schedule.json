@@ -1,82 +1,7 @@
 {
- "updatedAt": "2026-12-07T23:13:23+08:00",
+ "updatedAt": "2026-12-08T06:09:38+08:00",
  "note": "自动更新 8/9 项成功",
  "matches": [
-  {
-   "id": "epl-2026-99",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第10轮",
-   "title": "诺丁汉森林 vs 曼城",
-   "teams": [
-    "诺丁汉森林",
-    "曼城"
-   ],
-   "bj": "2026-11-08 01:30",
-   "dur": 115,
-   "note": "The City Ground",
-   "result": "诺丁汉森林 3:1 曼城"
-  },
-  {
-   "id": "f1-2026-20-q",
-   "src": "f1",
-   "sport": "f1",
-   "sub": "巴西大奖赛（第20站）",
-   "title": "排位赛",
-   "teams": [],
-   "bj": "2026-11-08 02:00",
-   "dur": 60,
-   "note": "英特拉格斯赛道"
-  },
-  {
-   "id": "liga-2026-119",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第12轮",
-   "title": "瓦伦西亚 vs 皇家马德里",
-   "teams": [
-    "瓦伦西亚",
-    "皇家马德里"
-   ],
-   "bj": "2026-11-08 04:00",
-   "dur": 115,
-   "note": "Camp de Mestalla",
-   "result": "瓦伦西亚 0:3 皇家马德里"
-  },
-  {
-   "id": "s16-sf-1",
-   "sport": "lol",
-   "sub": "S16 全球总决赛 · 半决赛",
-   "title": "半决赛 第1场",
-   "teams": [
-    "AL",
-    "BLG",
-    "TES",
-    "iG"
-   ],
-   "bj": "2026-11-08 06:00",
-   "dur": 300,
-   "tbdTeams": true
-  },
-  {
-   "id": "lol-115660540726095127",
-   "src": "lol",
-   "sport": "lol",
-   "sub": "S16 全球总决赛 · Semifinals",
-   "title": "GEN vs IG",
-   "teams": [
-    "GEN",
-    "IG"
-   ],
-   "bj": "2026-11-08 06:00",
-   "dur": 300,
-   "channels": [
-    "哔哩哔哩",
-    "虎牙",
-    "斗鱼"
-   ],
-   "result": "GEN 3 : IG 0"
-  },
   {
    "id": "epl-2026-93",
    "src": "epl",
@@ -2068,14 +1993,56 @@
    "bj": "2027-01-06 04:15",
    "dur": 115,
    "note": "Stadium of Light"
+  },
+  {
+   "id": "epl-2026-193",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "水晶宫 vs 切尔西",
+   "teams": [
+    "水晶宫",
+    "切尔西"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Selhurst Park"
+  },
+  {
+   "id": "epl-2026-195",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "富勒姆 vs 热刺",
+   "teams": [
+    "富勒姆",
+    "热刺"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Craven Cottage"
+  },
+  {
+   "id": "epl-2026-197",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "利兹联 vs 曼城",
+   "teams": [
+    "利兹联",
+    "曼城"
+   ],
+   "bj": "2027-01-07 04:15",
+   "dur": 115,
+   "note": "Elland Road"
   }
  ],
  "sources": [
   "F1 官方赛历：失败（403 https://api.jolpi.ca/ergast/f1/current/races.json?limit=100），保留旧数据",
   "欧国联 A 级：0 场",
   "欧冠：9 场",
-  "英超：31 场",
-  "西甲：12 场",
+  "英超：32 场",
+  "西甲：11 场",
   "德甲：7 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
