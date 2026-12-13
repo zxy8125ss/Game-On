@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-13T03:36:05+08:00",
+ "updatedAt": "2026-12-13T08:37:08+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "unl-2047872",
-   "src": "unl",
-   "sport": "football",
-   "sub": "欧国联 A 级 · A3 组",
-   "title": "捷克 vs 西班牙",
-   "teams": [
-    "捷克",
-    "西班牙"
-   ],
-   "bj": "2026-11-13 03:45",
-   "dur": 115,
-   "channels": [
-    "咪咕视频"
-   ],
-   "result": "捷克 0:2 西班牙"
-  },
-  {
-   "id": "unl-2047878",
-   "src": "unl",
-   "sport": "football",
-   "sub": "欧国联 A 级 · A1 组",
-   "title": "意大利 vs 法国",
-   "teams": [
-    "意大利",
-    "法国"
-   ],
-   "bj": "2026-11-13 03:45",
-   "dur": 115,
-   "channels": [
-    "咪咕视频"
-   ],
-   "result": "意大利 3:1 法国"
-  },
-  {
-   "id": "unl-2047879",
-   "src": "unl",
-   "sport": "football",
-   "sub": "欧国联 A 级 · A3 组",
-   "title": "英格兰 vs 克罗地亚",
-   "teams": [
-    "英格兰",
-    "克罗地亚"
-   ],
-   "bj": "2026-11-13 03:45",
-   "dur": 115,
-   "channels": [
-    "咪咕视频"
-   ],
-   "result": "英格兰 2:1 克罗地亚"
-  },
   {
    "id": "unl-2047886",
    "src": "unl",
@@ -1276,7 +1225,8 @@
    ],
    "bj": "2026-12-12 22:30",
    "dur": 115,
-   "note": "SIGNAL IDUNA PARK"
+   "note": "SIGNAL IDUNA PARK",
+   "result": "多特蒙德 4:2 奥格斯堡"
   },
   {
    "id": "epl-2026-148",
@@ -1290,7 +1240,8 @@
    ],
    "bj": "2026-12-12 23:00",
    "dur": 115,
-   "note": "Anfield"
+   "note": "Anfield",
+   "result": "利物浦 0:0 利兹联"
   },
   {
    "id": "epl-2026-149",
@@ -1304,7 +1255,8 @@
    ],
    "bj": "2026-12-13 01:30",
    "dur": 115,
-   "note": "Etihad Stadium"
+   "note": "Etihad Stadium",
+   "result": "曼城 3:3 切尔西"
   },
   {
    "id": "liga-2026-157",
@@ -1318,7 +1270,8 @@
    ],
    "bj": "2026-12-13 01:30",
    "dur": 115,
-   "note": "La Rosaleda"
+   "note": "La Rosaleda",
+   "result": "马拉加 0:6 巴塞罗那"
   },
   {
    "id": "liga-2026-151",
