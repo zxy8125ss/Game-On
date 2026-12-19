@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:18:26+08:00",
+ "updatedAt": "2026-12-19T17:59:54+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
   {
@@ -1152,7 +1152,8 @@
    ],
    "bj": "2026-12-19 03:30",
    "dur": 115,
-   "note": "Allianz Arena"
+   "note": "Allianz Arena",
+   "result": "拜仁 2:0 云达不莱梅"
   },
   {
    "id": "bl-2026-124",
@@ -1668,37 +1669,9 @@
     "马德里竞技",
     "桑坦德竞技"
    ],
-   "date": "2027-01-10",
+   "bj": "2027-01-09 21:00",
    "dur": 115,
-   "note": "Riyadh Air Metropolitano · 开球时间待联赛公布"
-  },
-  {
-   "id": "liga-2026-187",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第19轮",
-   "title": "奥萨苏纳 vs 巴塞罗那",
-   "teams": [
-    "奥萨苏纳",
-    "巴塞罗那"
-   ],
-   "date": "2027-01-10",
-   "dur": 115,
-   "note": "Estadio El Sadar · 开球时间待联赛公布"
-  },
-  {
-   "id": "liga-2026-188",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第19轮",
-   "title": "皇家马德里 vs 莱万特",
-   "teams": [
-    "皇家马德里",
-    "莱万特"
-   ],
-   "date": "2027-01-10",
-   "dur": 115,
-   "note": "Bernabéu · 开球时间待联赛公布"
+   "note": "Riyadh Air Metropolitano"
   },
   {
    "id": "bl-2026-131",
@@ -1715,6 +1688,20 @@
    "note": "ista-Borussia-Park"
   },
   {
+   "id": "liga-2026-188",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第19轮",
+   "title": "皇家马德里 vs 莱万特",
+   "teams": [
+    "皇家马德里",
+    "莱万特"
+   ],
+   "bj": "2027-01-10 04:00",
+   "dur": 115,
+   "note": "Bernabéu"
+  },
+  {
    "id": "bl-2026-130",
    "src": "bl",
    "sport": "football",
@@ -1727,6 +1714,20 @@
    "bj": "2027-01-11 00:30",
    "dur": 115,
    "note": "Volksparkstadion"
+  },
+  {
+   "id": "liga-2026-187",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第19轮",
+   "title": "奥萨苏纳 vs 巴塞罗那",
+   "teams": [
+    "奥萨苏纳",
+    "巴塞罗那"
+   ],
+   "bj": "2027-01-11 04:00",
+   "dur": 115,
+   "note": "Estadio El Sadar"
   },
   {
    "id": "bl-2026-138",
