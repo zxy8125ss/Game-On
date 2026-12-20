@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:05:37+08:00",
+ "updatedAt": "2026-12-20T22:53:39+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
   {
@@ -1167,7 +1167,8 @@
    ],
    "bj": "2026-12-19 22:30",
    "dur": 115,
-   "note": "BayArena"
+   "note": "BayArena",
+   "result": "勒沃库森 4:1 法兰克福"
   },
   {
    "id": "epl-2026-158",
@@ -1181,7 +1182,8 @@
    ],
    "bj": "2026-12-19 23:00",
    "dur": 115,
-   "note": "Etihad Stadium"
+   "note": "Etihad Stadium",
+   "result": "曼城 2:1 赫尔城"
   },
   {
    "id": "epl-2026-157",
@@ -1195,7 +1197,8 @@
    ],
    "bj": "2026-12-20 01:30",
    "dur": 115,
-   "note": "Anfield"
+   "note": "Anfield",
+   "result": "利物浦 2:1 热刺"
   },
   {
    "id": "bl-2026-125",
@@ -1209,7 +1212,8 @@
    ],
    "bj": "2026-12-20 01:30",
    "dur": 115,
-   "note": "Red Bull Arena"
+   "note": "Red Bull Arena",
+   "result": "莱比锡 2:0 多特蒙德"
   },
   {
    "id": "liga-2026-165",
@@ -1223,7 +1227,8 @@
    ],
    "bj": "2026-12-20 04:00",
    "dur": 115,
-   "note": "Spotify Camp Nou"
+   "note": "Spotify Camp Nou",
+   "result": "巴塞罗那 3:0 皇家社会"
   },
   {
    "id": "liga-2026-163",
