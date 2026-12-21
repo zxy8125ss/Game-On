@@ -1,97 +1,7 @@
 {
- "updatedAt": "2026-12-21T19:45:42+08:00",
- "note": "自动更新 8/9 项成功",
+ "updatedAt": "2026-12-22T02:15:14+08:00",
+ "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "epl-2026-108",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第11轮",
-   "title": "曼城 vs 富勒姆",
-   "teams": [
-    "曼城",
-    "富勒姆"
-   ],
-   "bj": "2026-11-21 20:30",
-   "dur": 115,
-   "note": "Etihad Stadium",
-   "result": "曼城 1:1 富勒姆"
-  },
-  {
-   "id": "bl-2026-85",
-   "src": "bl",
-   "sport": "football",
-   "sub": "德甲第10轮",
-   "title": "门兴 vs 多特蒙德",
-   "teams": [
-    "门兴",
-    "多特蒙德"
-   ],
-   "bj": "2026-11-21 22:30",
-   "dur": 115,
-   "note": "ista-Borussia-Park",
-   "result": "门兴 0:1 多特蒙德"
-  },
-  {
-   "id": "bl-2026-89",
-   "src": "bl",
-   "sport": "football",
-   "sub": "德甲第10轮",
-   "title": "勒沃库森 vs 帕德博恩",
-   "teams": [
-    "勒沃库森",
-    "帕德博恩"
-   ],
-   "bj": "2026-11-21 22:30",
-   "dur": 115,
-   "note": "BayArena",
-   "result": "勒沃库森 4:0 帕德博恩"
-  },
-  {
-   "id": "epl-2026-104",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第11轮",
-   "title": "切尔西 vs 利兹联",
-   "teams": [
-    "切尔西",
-    "利兹联"
-   ],
-   "bj": "2026-11-21 23:00",
-   "dur": 115,
-   "note": "Stamford Bridge",
-   "result": "切尔西 1:4 利兹联"
-  },
-  {
-   "id": "epl-2026-110",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第11轮",
-   "title": "热刺 vs 伊普斯维奇",
-   "teams": [
-    "热刺",
-    "伊普斯维奇"
-   ],
-   "bj": "2026-11-21 23:00",
-   "dur": 115,
-   "note": "Tottenham Hotspur Stadium",
-   "result": "热刺 2:0 伊普斯维奇"
-  },
-  {
-   "id": "epl-2026-109",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第11轮",
-   "title": "纽卡斯尔 vs 阿森纳",
-   "teams": [
-    "纽卡斯尔",
-    "阿森纳"
-   ],
-   "bj": "2026-11-22 01:30",
-   "dur": 115,
-   "note": "St. James' Park",
-   "result": "纽卡斯尔 2:2 阿森纳"
-  },
   {
    "id": "liga-2026-129",
    "src": "liga",
@@ -1967,17 +1877,33 @@
    "channels": [
     "咪咕视频"
    ]
+  },
+  {
+   "id": "ucl-2049678",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "萨巴赫 vs 那不勒斯",
+   "teams": [
+    "萨巴赫",
+    "那不勒斯"
+   ],
+   "bj": "2027-01-21 01:45",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
   }
  ],
  "sources": [
   "F1 官方赛历：0 场",
   "欧国联 A 级：0 场",
-  "欧冠：4 场",
-  "英超：33 场",
+  "欧冠：5 场",
+  "英超：31 场",
   "西甲：12 场",
-  "德甲：10 场",
+  "德甲：8 场",
   "LoL 电竞：0 场",
-  "WTA 网球：失败（401 https://api.wtatennis.com/tennis/tournaments/?page=0&pageSize=30&excludeLeve），保留旧数据",
+  "WTA 网球：0 场",
   "官方页面整理：0 条改动"
  ],
  "review": {
