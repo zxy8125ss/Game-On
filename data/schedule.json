@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-24T23:57:15+08:00",
+ "updatedAt": "2026-12-25T04:00:51+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "ucl-2049625",
-   "src": "ucl",
-   "sport": "football",
-   "sub": "欧冠 · League 组",
-   "title": "皇家马德里 vs 埃因霍温",
-   "teams": [
-    "皇家马德里",
-    "埃因霍温"
-   ],
-   "bj": "2026-11-25 04:00",
-   "dur": 115,
-   "channels": [
-    "咪咕视频"
-   ],
-   "result": "皇家马德里 5:1 埃因霍温"
-  },
-  {
-   "id": "ucl-2049626",
-   "src": "ucl",
-   "sport": "football",
-   "sub": "欧冠 · League 组",
-   "title": "曼城 vs 那不勒斯",
-   "teams": [
-    "曼城",
-    "那不勒斯"
-   ],
-   "bj": "2026-11-25 04:00",
-   "dur": 115,
-   "channels": [
-    "咪咕视频"
-   ],
-   "result": "曼城 2:2 那不勒斯"
-  },
-  {
-   "id": "ucl-2049627",
-   "src": "ucl",
-   "sport": "football",
-   "sub": "欧冠 · League 组",
-   "title": "阿森纳 vs 多特蒙德",
-   "teams": [
-    "阿森纳",
-    "多特蒙德"
-   ],
-   "bj": "2026-11-25 04:00",
-   "dur": 115,
-   "channels": [
-    "咪咕视频"
-   ],
-   "result": "阿森纳 1:1 多特蒙德"
-  },
   {
    "id": "ucl-2049642",
    "src": "ucl",
@@ -1920,15 +1869,99 @@
    "bj": "2027-01-23 22:30",
    "dur": 115,
    "note": "MHPArena"
+  },
+  {
+   "id": "liga-2026-201",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第21轮",
+   "title": "阿拉维斯 vs 巴塞罗那",
+   "teams": [
+    "阿拉维斯",
+    "巴塞罗那"
+   ],
+   "date": "2027-01-24",
+   "dur": 115,
+   "note": "Mendizorroza · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-203",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第21轮",
+   "title": "拉科鲁尼亚 vs 马德里竞技",
+   "teams": [
+    "拉科鲁尼亚",
+    "马德里竞技"
+   ],
+   "date": "2027-01-24",
+   "dur": 115,
+   "note": "Estadio ABANCA-RIAZOR · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-208",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第21轮",
+   "title": "皇家马德里 vs 皇家贝蒂斯",
+   "teams": [
+    "皇家马德里",
+    "皇家贝蒂斯"
+   ],
+   "date": "2027-01-24",
+   "dur": 115,
+   "note": "Bernabéu · 开球时间待联赛公布"
+  },
+  {
+   "id": "epl-2026-211",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "阿森纳 vs 纽卡斯尔",
+   "teams": [
+    "阿森纳",
+    "纽卡斯尔"
+   ],
+   "bj": "2027-01-24 01:30",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "bl-2026-157",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第18轮",
+   "title": "汉堡 vs 多特蒙德",
+   "teams": [
+    "汉堡",
+    "多特蒙德"
+   ],
+   "bj": "2027-01-24 01:30",
+   "dur": 115,
+   "note": "Volksparkstadion"
+  },
+  {
+   "id": "epl-2026-212",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "布莱顿 vs 曼城",
+   "teams": [
+    "布莱顿",
+    "曼城"
+   ],
+   "bj": "2027-01-24 04:00",
+   "dur": 115,
+   "note": "American Express Stadium"
   }
  ],
  "sources": [
   "F1 官方赛历：0 场",
   "欧国联 A 级：0 场",
   "欧冠：10 场",
-  "英超：29 场",
-  "西甲：9 场",
-  "德甲：9 场",
+  "英超：31 场",
+  "西甲：12 场",
+  "德甲：10 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
   "官方页面整理：0 条改动"
