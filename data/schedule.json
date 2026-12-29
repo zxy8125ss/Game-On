@@ -1,22 +1,7 @@
 {
- "updatedAt": "2026-12-29T12:42:06+08:00",
+ "updatedAt": "2026-12-29T20:28:07+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "epl-2026-114",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第12轮",
-   "title": "埃弗顿 vs 利物浦",
-   "teams": [
-    "埃弗顿",
-    "利物浦"
-   ],
-   "bj": "2026-11-29 20:00",
-   "dur": 115,
-   "note": "Hill Dickinson Stadium",
-   "result": "埃弗顿 1:1 利物浦"
-  },
   {
    "id": "epl-2026-120",
    "src": "epl",
