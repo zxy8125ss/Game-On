@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T19:50:38+08:00",
- "note": "自动更新 8/9 项成功",
+ "updatedAt": "2026-12-31T00:37:45+08:00",
+ "note": "自动更新 9/9 项成功",
  "matches": [
   {
    "id": "liga-2026-229",
@@ -863,7 +863,8 @@
    ],
    "bj": "2026-12-30 03:30",
    "dur": 115,
-   "note": "Tottenham Hotspur Stadium"
+   "note": "Tottenham Hotspur Stadium",
+   "result": "热刺 1:1 布莱顿"
   },
   {
    "id": "epl-2026-174",
@@ -877,7 +878,8 @@
    ],
    "bj": "2026-12-30 04:15",
    "dur": 115,
-   "note": "Hill Dickinson Stadium"
+   "note": "Hill Dickinson Stadium",
+   "result": "埃弗顿 0:0 曼城"
   },
   {
    "id": "epl-2026-175",
@@ -1927,7 +1929,7 @@
   "德甲：11 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
-  "官方页面整理失败（fetch failed）"
+  "官方页面整理：0 条改动"
  ],
  "review": {
   "by": "claude",
